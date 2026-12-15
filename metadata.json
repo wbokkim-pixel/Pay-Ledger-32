@@ -1,0 +1,6 @@
+{
+  "name": "페이롤웍스 — 엑셀 연동 자동 급여 계산기",
+  "description": "한국 근로기준법과 세무 실무를 반영한 엑셀 연동 자동 급여 정산, 비과세 분리, 가산수당 계산, 급여명세서 일괄 PDF 생성 및 이메일 발송 도구",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
